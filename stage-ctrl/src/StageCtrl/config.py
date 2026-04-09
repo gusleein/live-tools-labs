@@ -1,0 +1,3 @@
+LOG_ENABLED = True
+LOG_LEVEL = "ERROR"   # "DEBUG" | "INFO" | "ERROR"
+SILENT_FAIL = True
